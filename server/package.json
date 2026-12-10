@@ -16,7 +16,7 @@
     "better-sqlite3": "^12.11.1",
     "express": "^5.2.1",
     "tsx": "^4.23.13",
-    "ws": "^8.21.3",
+    "ws": "^8.23.0",
     "zod": "^4.5.2"
   },
   "devDependencies": {
